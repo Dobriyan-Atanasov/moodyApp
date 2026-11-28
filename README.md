@@ -8,60 +8,6 @@ Moody is a mobile marketplace application developed for the SoftUni React Native
 
 The APK can be installed directly on an Android device without Expo Go or a development server.
 
-## Technologies
-
-- React Native, React and JavaScript
-- Expo SDK 58
-- React Navigation
-- Gluestack UI and NativeWind
-- Supabase Authentication, PostgreSQL and Storage
-- Expo SecureStore and Expo ImagePicker
-- Expo Application Services (EAS Build)
-
-## Installation and Local Development
-
-Prerequisites: Node.js, npm, a compatible Android device with Expo Go or an Android emulator, and a configured Supabase backend.
-
-```bash
-git clone https://github.com/Dobriyan-Atanasov/moodyApp.git
-cd moodyApp
-npm ci
-```
-
-Create a `.env.local` file in the project root:
-
-```env
-EXPO_PUBLIC_SUPABASE_URL=your_supabase_url
-EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
-```
-
-The Supabase backend must contain the required database tables, authentication configuration, storage bucket and access policies.
-
-Start the development server:
-
-```bash
-npm start
-```
-
-Scan the QR code using Expo Go or run the application on an Android emulator.
-
-### Building the Android APK
-
-```bash
-npm install --global eas-cli
-eas login
-```
-
-Configure the Supabase environment variables in the Expo Preview environment, then run:
-
-```bash
-eas build --platform android --profile preview
-```
-
-The preview profile generates a standalone Android APK.
-
----
-
 # Functional Guide
 
 ## 1. Project Overview
