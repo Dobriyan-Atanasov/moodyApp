@@ -1,10 +1,10 @@
-# MoodyApp
+# Moody
 
-MoodyApp is a mobile marketplace application developed for the SoftUni React Native Regular Exam.
+Moody is a mobile marketplace application developed for the SoftUni React Native Regular Exam.
 
 ## Download Android APK
 
-[Download MoodyApp v1.0.0 for Android](https://github.com/Dobriyan-Atanasov/moodyApp/releases/download/v1.0.0/Moody.apk)
+[Download Moody v1.0.0 for Android](https://github.com/Dobriyan-Atanasov/moodyApp/releases/download/v1.0.0/Moody.apk)
 
 The APK can be installed directly on an Android device without Expo Go or a development server.
 
@@ -66,11 +66,11 @@ The preview profile generates a standalone Android APK.
 
 ## 1. Project Overview
 
-**Application Name:** MoodyApp
+**Application Name:** Moody
 
 **Application Category / Topic:** Marketplace / E-commerce
 
-**Main Purpose:** MoodyApp allows users to discover, publish and manage product listings across different categories. Users can browse, search and filter products, save favorites and publish their own items with photographs captured using their device camera or selected from their gallery.
+**Main Purpose:** Moody allows users to discover, publish and manage product listings across different categories. Users can browse, search and filter products, save favorites and publish their own items with photographs captured using their device camera or selected from their gallery.
 
 ## 2. User Access & Permissions
 
@@ -138,7 +138,7 @@ Selecting a product navigates to Product Details with the product ID passed as a
 
 ## 6. Data Source & Backend
 
-MoodyApp uses Supabase as its external backend, communicating through asynchronous API requests. Supabase provides authentication, PostgreSQL, photograph storage and Row Level Security.
+Moody uses Supabase as its external backend, communicating through asynchronous API requests. Supabase provides authentication, PostgreSQL, photograph storage and Row Level Security.
 
 | Table | Purpose |
 |---|---|
@@ -216,7 +216,7 @@ Camera permissions are requested before camera access. Photographs are uploaded 
 
 ## 11. Typical User Flow
 
-1. Open MoodyApp and browse available products.
+1. Open Moody and browse available products.
 2. Search, filter or sort products.
 3. Select a product to view its details and photographs.
 4. Register or log in.
